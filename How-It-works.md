@@ -48,7 +48,7 @@ The Portal shader is where the recursive part of the rendering takes place.
 5. Call the sectorShader on the sector referenced by the portal, passing it the new clipping space
 
 # ClippingSpace
-A ClippingSpace is a set of planes, that define a volume. A point is in this volume if it is on the same as the normal vector of each plane.
+A ClippingSpace is a set of planes, that define a volume. A point is defined as this volume if it lays on the same  side of each plane, the planes normal.
 There are two types of clipping spaces:
 * Perspective Clipping Space:
   * Perspective Clipping space's are used for render portals, and can be created from a 3d polygon, and a single point where all of the planes intersect. If the point chosen to create the Clipping Space from is the camera, then any polygon clipped into that clipping space, when viewed from the camera's position, will appear to be clipped to the polygon it was created from.
