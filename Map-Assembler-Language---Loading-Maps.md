@@ -8,6 +8,7 @@ Maps in SectorEdit are actually short programs that load the map data into the e
 
 Example:
 `;[command][value 1][value 2]!`
+
 Anything outside of a [block] will ignored, and file should end with ";[eof]!"
 
 ## Syntax
