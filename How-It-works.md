@@ -29,6 +29,7 @@ The rendering process is recursive, and is started by:
 2. Calling the **SectorShader** on the sector containing the camera, using the previously mentioned clipping space.
 
 It is finished by:
+
 3. Translating the finished triangle buffer (and texture buffer) to openGL.
 
 **Note:** The triangle buffer, and texture buffer are also cleared before rendering.
