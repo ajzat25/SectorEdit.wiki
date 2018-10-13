@@ -1,7 +1,12 @@
 Maps in SectorEdit are actually short programs that load the map data into the engine, and they are written in the SectorEdit Map Assembler Language (SEMA).
 
-## Structure
-`;[form][block][block]!`
+## Structure of File
+ * `;` = start command
+ * `[` = begin block
+ * `]` = end block
+ * `!` = end command
+Example:
+`;[form][value 1][value 2]!`
 
 ## Syntax
 Command | Usage | Number of Blocks | Block Values
