@@ -1,3 +1,6 @@
+### Note
+Please refer to my dictionary of graphics math for specifics.
+
 # Overview: Modes
 The engine has two modes:
 * CPU accelerated / Wall Clipped
@@ -47,6 +50,8 @@ The Portal shader is where the recursive part of the rendering takes place.
 4. Create a new clipping space using the clipped polygon, and the position of the camera
 5. Call the sectorShader on the sector referenced by the portal, passing it the new clipping space
 
+# Texture Injection
+
 # ClippingSpace
 A ClippingSpace is a set of planes, that define a volume. A point is defined as this volume if it lays on the same  side of each plane, the planes normal.
 There are two types of clipping spaces:
@@ -57,3 +62,12 @@ There are two types of clipping spaces:
 
 # Triangle Stack
 The triangle stack is simple: a list of triangles, and their textures. At the end of every frame the texture stack is drawn texture by texture with OpenGL.
+
+# Sector Traversal
+
+# Ray Tests
+
+# Physics
+-- a collision affecting one point affects the entire box + recursion
+
+# Box collider
