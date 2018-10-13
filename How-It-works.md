@@ -43,7 +43,7 @@ The Face shader draws one face, into a clipping space.
 2. Clip that to the parent portals clipping space. (This step is skipped if CPU acceleration is disabled)
 3. If there are not enough remaining points to make a triangle: stop processing this face
 4. Inject Texture Coordinates
-5. Triangulate the polygon, and add the result to the triangle stack
+5. Triangulate the polygon, and add the result to the triangle stack. A Visualization of triangulation can be [seen here](https://youtu.be/O8af9gzHoMU).
 
 ### PortalShader
 The Portal shader is where the recursive part of the rendering takes place.
