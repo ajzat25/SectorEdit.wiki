@@ -51,4 +51,6 @@ The Portal shader is where the recursive part of the rendering takes place.
 A ClippingSpace is a set of planes, that define a volume. A point is in this volume if it is on the same as the normal vector of each plane.
 There are two types of clipping spaces:
 * Perspective Clipping Space:
-... * Perspective Clipping space's are used for render portals, and can be created from a 3d polygon, and a single point. If the point chosen to create the Clipping Space from is the camera, then any polygon clipped into that clipping space, when viewed from the camera's position, will appear to be clipped to the polygon it was created from.
+  * Perspective Clipping space's are used for render portals, and can be created from a 3d polygon, and a single point where all of the planes intersect. If the point chosen to create the Clipping Space from is the camera, then any polygon clipped into that clipping space, when viewed from the camera's position, will appear to be clipped to the polygon it was created from.
+* Orthographic Clipping Space:
+  * An Orthographic Clipping Space is used for physics, like a perspective clipping space it defines a volume, and the same method can be used to test if a point is in that volume, however; unlike a perspective clipping space the planes never meet at a single point. This type of clipping space can be created from a polygon and it's normal vector, such that all of the planes in the clipping space are parallel to the normal vector. This provides a simple test to determine if a point is inside a 3d polygon.
