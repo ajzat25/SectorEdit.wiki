@@ -7,7 +7,7 @@ The engine has two modes:
 In the CPU accelerated mode the engine uses a technique called portal rendering, however it's implementation is unusual and designed to supplement the GPU's capabilities.
 
 ## Overview: Standard
-In standard mode the engine uses uses portals to keep track of what sectors are partially visible, however it does not reduce geometry within sectors. This mode should only be used when there is a CPU bottleneck, or a GPU bus bottleneck on maps with high levels of detail.
+In standard mode the engine uses uses portals to keep track of what sectors are partially visible, however it does not reduce geometry within sectors. This mode should only be used when there is a CPU bottleneck, or a GPU bus bottleneck on maps with high levels of detail. **This page will not cover the standard mode.**
 
 # Space Partitioning
 Before Runtime the map is subdivided into convex **Sectors**, Sectors are groups of **Faces**, and **Portals**. Faces are the visible walls in any given sector, and Portals are the Edges of the sector with no face. All Portals contain a polygon, and a reference to a sector on the other side of the portal (a value for an opposite portal is also stored to prevent infinite sector loops). When the partitioned map's sectors are connected they form a mesh that connects each sector to its adjacent sectors, this is called the **Sector Mesh**
