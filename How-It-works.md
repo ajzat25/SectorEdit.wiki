@@ -32,8 +32,6 @@ It is finished by:
 
 3. Translating the finished triangle buffer (and texture buffer) to openGL.
 
-**Note:** The triangle buffer, and texture buffer are also cleared before rendering.
-
 ### SectorShader
 The SectorShader does two things:
 1. Call the FaceShader on all Faces in the sector (Passing the parent portals clippingSpace)
