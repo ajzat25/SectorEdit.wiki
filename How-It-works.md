@@ -58,8 +58,10 @@ Because walls are clipped before rendering the texture coordinates are generated
 1. Transform the polygon to lay on the U,V plane such that Z=0 for all coplanar points
    * This Transformation is quite simple to perform, however it requires some pre-calculation:
      1. Find the "right vector" of the plane:
-        * For planes who's normal is not parallel to the X,Y plane: The cross product of a vector pointing up (0,0,1), and the normal vector of the plane: `right = (0,0,1) X Normal`
-        * For planes who's normal vector is parallel to the X,Y Plane: A fixed value of (0,1,0) is used
+        * For planes who's normal is not parallel to the X,Y plane: 
+           * The cross product of a vector pointing up (0,0,1), and the normal vector of the plane: `right = (0,0,1) X Normal`
+        * For planes who's normal vector is parallel to the X,Y Plane: 
+           * A fixed value of (0,1,0) is used
      2. Find to transformation vector for U, and V axis
         * `U Transform = (Right Vector)`
         * `V Transform = (Right Vector) X (Plane Normal)` (Where X is a cross product)
