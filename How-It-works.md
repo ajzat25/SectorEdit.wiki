@@ -1,6 +1,3 @@
-### Note
-Please refer to my dictionary of graphics math for specifics.
-
 # Overview: Modes
 The engine has two modes:
 * CPU accelerated / Wall Clipped
@@ -34,7 +31,7 @@ The SectorShader does two things:
 1. Call the FaceShader on all Faces in the sector (Passing the parent portals clippingSpace)
 2. Call the PortalShader on all Portals in the sector, except the portal from which the sector has been drawn from. (Passing the parent portals clippingSpace)
 
-# FaceShader
+### FaceShader
 The Face shader draws one face, into a clipping space.
 1. Clip the Face to the near plane
 2. Clip that to the parent portals clipping space. (This step is skipped if CPU acceleration is disabled)
@@ -42,7 +39,7 @@ The Face shader draws one face, into a clipping space.
 4. Inject Texture Coordinates
 5. Triangulate the polygon, and add the result to the triangle stack
 
-# PortalShader
+### PortalShader
 The Portal shader is where the recursive part of the rendering takes place.
 1. Clip the Portal's polygon to the special near plane for portals (this near plane is slightly behind the player)
 2. Clip that to the Parents clippingSpace
@@ -50,9 +47,9 @@ The Portal shader is where the recursive part of the rendering takes place.
 4. Create a new clipping space using the clipped polygon, and the position of the camera
 5. Call the sectorShader on the sector referenced by the portal, passing it the new clipping space
 
-# Texture Injection
+### Texture Injection
 
-# ClippingSpace
+## ClippingSpace
 A ClippingSpace is a set of planes, that define a volume. A point is defined as this volume if it lays on the same  side of each plane, the planes normal.
 There are two types of clipping spaces:
 * Perspective Clipping Space:
@@ -60,14 +57,14 @@ There are two types of clipping spaces:
 * Orthographic Clipping Space:
   * An Orthographic Clipping Space is used for physics, like a perspective clipping space it defines a volume, and the same method can be used to test if a point is in that volume, however; unlike a perspective clipping space the planes never meet at a single point. This type of clipping space can be created from a polygon and it's normal vector, such that all of the planes in the clipping space are parallel to the normal vector. This provides a simple test to determine if a point is inside a 3d polygon.
 
-# Triangle Stack
+### Triangle Stack
 The triangle stack is simple: a list of triangles, and their textures. At the end of every frame the texture stack is drawn texture by texture with OpenGL.
 
-# Sector Traversal
+### Sector Traversal
 
-# Ray Tests
+### Ray Tests
 
 # Physics
 -- a collision affecting one point affects the entire box + recursion
 
-# Box collider
+## Box collider
