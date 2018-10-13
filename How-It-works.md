@@ -15,8 +15,8 @@ Before Runtime the map is subdivided into convex **Sectors**, Sectors are groups
 # Rendering!
 The rendering process is recursive, and is started by:
 1. Creating a initial clipping space that contains the camera entire view
-2. Calling the **SectorShader** on the sector containing the camera, using the previously mentioned clipping space
-**Note**: the triangle buffer, and texture buffer are also cleared before rendering.
+2. Calling the **SectorShader** on the sector containing the camera, using the previously mentioned clipping space.
+**Note:** the triangle buffer, and texture buffer are also cleared before rendering.
 
 # SectorShader
 The SectorShader is quite simple
