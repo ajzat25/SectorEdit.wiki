@@ -1,5 +1,8 @@
 Maps in SectorEdit are actually short programs that load the map data into the engine, and they are written in the SectorEdit Map Assembler Language (SEMA).
 
+## Structure
+`;[form][block][block]!`
+
 ## Syntax
 Command | Usage | Number of Blocks | Block Values
 --------|-------|------------------|--------------
@@ -18,7 +21,7 @@ wlin | Sets the stretch transformation vector for texture injection | 2 | 1:x, 2
 wshf | Sets the shift transformation vector for texture injection | 2 | 1:x, 2:y
 wrot | Sets the rotation transformation for texture injection | 1 | angle (in degrees)
 norender | Sets the flag to disable rendering of the face | 0 | na
-nophysics | Sets the flag to disable rendering of the face | 0 | na
+nophysics | Sets the flag to disable physics on the face | 0 | na
 push_wall | Pushes the wall buffer to the sector buffer, and resets it | 0 | na
 
 
