@@ -11,6 +11,14 @@ Example:
 
 Anything outside of a [block] will ignored, and file should end with `;[eof]!`
 
+```
+/--|
+|  V
+| Load Points
+|  V
+|--|
+```
+
 ## Syntax
 Command | Usage | Number of Blocks | Block Values
 --------|-------|------------------|--------------
