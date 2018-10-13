@@ -11,6 +11,8 @@ Example:
 
 Anything outside of a [block] will ignored, and file should end with `;[eof]!`
 
+Below is a map of the buffers used to load the map:
+
 ```
 +-----------------------------+
 |                  Map Buffer |
@@ -28,6 +30,7 @@ Anything outside of a [block] will ignored, and file should end with `;[eof]!`
 | +-------------------------+ |
 +-----------------------------+
 ```
+Pushing a buffer will attach a copy of it to it's parent (eg: pushing the face buffer add a copy of the face buffer to the current sector buffer). Additionally pushing the Map buffer will return from the map loader.
 
 ## Syntax
 Command | Usage | Number of Blocks | Block Values
