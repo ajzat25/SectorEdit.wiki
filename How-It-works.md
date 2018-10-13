@@ -9,15 +9,13 @@ In the CPU accelerated mode the engine uses a technique called portal rendering,
 ### Overview: Standard
 In standard mode the engine uses uses portals to keep track of what sectors are partially visible, however it does not reduce geometry within sectors. This mode should only be used when there is a CPU bottleneck, or a GPU bus bottleneck on maps with high levels of detail. **This page will not cover the standard mode.**
 
-***
-
 # A Special Implementation of Portal Rendering
 SectorEdit does portal rendering differently that most programs, in fact, it's implementation can be compared to ray-casting. Rather than creating render portals in screen space, render portals are created in world space as **clippingSpaces**. These clipping spaces are volumes projected from the camera, through each portal. This, in effect, defines the volume that a ray-caster's rays would pass through without the expensive process of ray-casting.
 
-# Space Partitioning
+## Space Partitioning
 Before Runtime the map is subdivided into convex **Sectors**. Sectors are groups of **Faces**, and **Portals**. Faces are the visible walls in any given sector, and Portals are the Edges of the sector with no face. All Portals contain a polygon, and a reference to a sector on the other side of the portal (a value for an opposite portal is also stored to prevent infinite sector loops). When the partitioned map's sectors are connected they form a mesh that connects each sector to its adjacent sectors, this is called the **Sector Mesh**, and It has some usefull properties that will speed up rendering, and physics calculations.
 
-# Rendering!
+## Rendering!
 The rendering process is recursive, and is started by:
 1. Creating a initial clipping space that contains the camera entire view
 2. Calling the **SectorShader** on the sector containing the camera, using the previously mentioned clipping space.
