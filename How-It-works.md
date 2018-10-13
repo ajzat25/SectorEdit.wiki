@@ -1,4 +1,4 @@
-## Overview: Modes
+# Overview: Modes
 The engine has two modes:
 * CPU accelerated / Wall Clipped
 * Standard
