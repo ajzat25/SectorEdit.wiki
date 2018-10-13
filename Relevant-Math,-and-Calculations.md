@@ -12,4 +12,11 @@ A flat surface, often defined in computer graphics by a normal vector, and a sin
 ### Normal Vector
 A vector perpendicular to a surface.
 
-### 
+### Line
+A line is without change in direction, without thickness, and extends in both directions without end. Can be stored as two points, or a single point with direction.
+
+### Ray
+Similar to a line, however it only extends infinity in one direction, and terminates at one point.
+
+### Segment
+Similar to a line, however it does not extend infinitely, and has two end points.
