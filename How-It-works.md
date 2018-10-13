@@ -27,3 +27,17 @@ The SectorShader does two things:
 2. Call the PortalShader on all Portals in the sector, except the portal from which the sector has been drawn from. (Passing the parent portals clippingSpace)
 
 # FaceShader
+The Face shader draws one face, into a clipping space.
+1. Clip the Face to the near plane
+2. Clip that to the parent portals clipping space.
+3. If there are not enough remaining points to make a triangle: stop processing this face
+4. Inject Texture Coordinates
+5. Triangulate the polygon, and add the result to the triangle stack
+
+# PortalShader
+The Portal shader is where the recursive part of the rendering takes place.
+1. Clip the Portal's polygon to the special near plane for portals (this near plane is slightly behind the player)
+2. Clip that to the Parents clippingSpace
+3. If there are not enough remaining points to make a triangle: stop processing this portal
+4. Create a new clipping space using the clipped polygon, and the position of the camera
+5. Call the sectorShader on the sector referenced by the portal, passing it the new clipping space
