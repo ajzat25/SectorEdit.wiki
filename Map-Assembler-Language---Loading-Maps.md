@@ -14,9 +14,9 @@ Anything outside of a [block] will ignored, and file should end with `;[eof]!`
 ## Syntax
 Command | Usage | Number of Blocks | Block Values
 --------|-------|------------------|--------------
-apt | Loads a map vertex into the sector-mesh | 3 | 1:x, 2:y, 3:z
-eof | Signals the end of the map, and pushes the map buffer into the engine | 0 | na
-push_sector | Pushes the sector buffer to the map buffer, and resets it | 0 | na
+`apt` | Loads a map vertex into the sector-mesh | 3 | 1:x, 2:y, 3:z
+`eof` | Signals the end of the map, and pushes the map buffer into the engine | 0 | na
+`push_sector` | Pushes the sector buffer to the map buffer, and resets it | 0 | na
 
 
 ### Face Loading
