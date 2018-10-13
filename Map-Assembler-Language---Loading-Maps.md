@@ -89,7 +89,6 @@ devmap1, by Andrew Johnson 2018 (SectorEdit18 v0.4b, sea v0.1);
 [apt] [13]  [13][-8]  !;
 [apt] [9]   [9] [-4]  !;
 [apt] [9]   [13][-4]  !;
-
 [awpt] [7] [4] [0] [3]  !; [wtex][0]!; [wlin][2][2]!; [wshf][0][0]!; [wrot][0]!; [push_wall]!;
 [awpt] [4] [5] [1] [0]  !; [wtex][2]!; [wlin][2][2]!; [wshf][0][0]!; [wrot][0]!; [push_wall]!;
 [awpt] [5] [6] [2] [1]  !; [wtex][0]!; [wlin][2][2]!; [wshf][0][0]!; [wrot][0]!; [push_wall]!;
@@ -101,7 +100,6 @@ devmap1, by Andrew Johnson 2018 (SectorEdit18 v0.4b, sea v0.1);
 [awpt] [9] [8] [3] [2]  !; [wtex][2]!; [wlin][2][2]!; [wshf][0][1]!; [wrot][0]!; [push_wall]!;
 [appt] [12][13][9] [8]  !; [pref][1][0]!; [push_portal]!;
 [push_sector]!;
-
 [awpt] [14] [10] [9]  [13]  !; [wtex][0]!; [wlin][2][2]!; [wshf][0][0]!; [wrot][0]!; [push_wall]!;
 [awpt] [8]  [11] [15] [12]  !; [wtex][0]!; [wlin][2][2]!; [wshf][0][0]!; [wrot][0]!; [push_wall]!;
 [awpt] [15] [14] [13] [12]  !; [wtex][1]!; [wlin][2][2]!; [wshf][0][0]!; [wrot][0]!; [push_wall]!;
@@ -109,7 +107,6 @@ devmap1, by Andrew Johnson 2018 (SectorEdit18 v0.4b, sea v0.1);
 [appt] [8]  [9]  [13] [12]  !; [pref][0][0]!; [push_portal]!;
 [appt] [15] [14] [10] [11]  !; [pref][2][0]!; [push_portal]!;
 [push_sector]!;
-
 [awpt] [19] [18] [17]  [16]  !; [wtex][0]!; [wlin][2][2]!; [wshf][0][0]!; [wrot][0]!; [push_wall]!;
 [awpt] [20] [24] [25]  [23]  !; [wtex][0]!; [wlin][2][2]!; [wshf][0][0]!; [wrot][0]!; [push_wall]!;
 [awpt] [24] [20] [16]  [17]  !; [wtex][1]!; [wlin][2][2]!; [wshf][0][0]!; [wrot][0]!; [push_wall]!;
@@ -122,7 +119,6 @@ devmap1, by Andrew Johnson 2018 (SectorEdit18 v0.4b, sea v0.1);
 [appt] [11] [10] [14]  [15]  !; [pref][1][1]!; [push_portal]!;
 [appt] [24] [25] [22]  [21]  !; [pref][3][0]!; [push_portal]!;
 [push_sector]!;
-
 [awpt] [21] [22] [27]  [26]  !; [wtex][0]!; [wlin][2][2]!; [wshf][0][0]!; [wrot][0]!; [push_wall]!;
 [awpt] [25] [24] [28]  [29]  !; [wtex][0]!; [wlin][2][2]!; [wshf][0][0]!; [wrot][0]!; [push_wall]!;
 [awpt] [24] [21] [26]  [28]  !; [wtex][1]!; [wlin][2][2]!; [wshf][0][0]!; [wrot][0]!; [push_wall]!;
@@ -130,7 +126,6 @@ devmap1, by Andrew Johnson 2018 (SectorEdit18 v0.4b, sea v0.1);
 [appt] [21] [22] [25]  [24]  !; [pref][2][1]!; [push_portal]!;
 [appt] [28] [29] [27]  [26]  !; [pref][4][0]!; [push_portal]!;
 [push_sector]!;
-
 [awpt] [30] [31] [33]  [32]  !; [wtex][1]!; [wlin][2][2]!; [wshf][0][0]!; [wrot][0]!; [push_wall]!;
 [awpt] [27] [29] [33]  [31]  !; [wtex][1]!; [wlin][2][2]!; [wshf][0][1]!; [wrot][0]!; [push_wall]!;
 [awpt] [30] [32] [28]  [26]  !; [wtex][1]!; [wlin][2][2]!; [wshf][0][1]!; [wrot][0]!; [push_wall]!;
@@ -142,7 +137,6 @@ devmap1, by Andrew Johnson 2018 (SectorEdit18 v0.4b, sea v0.1);
 [appt] [26] [27] [29]  [28]  !; [pref][3][1]!; [push_portal]!;
 [appt] [34] [35] [37]  [36]  !; [pref][5][0]!; [push_portal]!;
 [push_sector]!;
-
 [awpt] [40] [41] [39]  [38]  !; [wtex][1]!; [wlin][2][2]!; [wshf][0][0]!; [wrot][0]!; [push_wall]!;
 [awpt] [42] [43] [35]  [34]  !; [wtex][1]!; [wlin][2][2]!; [wshf][0][0]!; [wrot][0]!; [push_wall]!;
 [awpt] [41] [40] [36]  [37]  !; [wtex][1]!; [wlin][2][2]!; [wshf][0][0]!; [wrot][0]!; [push_wall]!;
@@ -150,6 +144,5 @@ devmap1, by Andrew Johnson 2018 (SectorEdit18 v0.4b, sea v0.1);
 [awpt] [39] [41] [37]  [35]  !; [wtex][1]!; [wlin][2][2]!; [wshf][0][0]!; [wrot][0]!; [push_wall]!;
 [appt] [36] [37] [35]  [34]  !; [pref][4][1]!; [push_portal]!;
 [push_sector]!;
-
 [eof]!
 ```
