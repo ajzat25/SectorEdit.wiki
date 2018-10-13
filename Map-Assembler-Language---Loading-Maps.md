@@ -8,6 +8,7 @@ apt | Loads a map vertex into the sector-mesh | 3 | 1:x, 2:y, 3:z
 eof | Signals the end of the map, and pushes the map buffer into the engine | 0 | na
 push_sector | Pushes the sector buffer to the map buffer, and resets it | 0 | na
 
+
 Face Loading
 Command | Usage | Number of Blocks | Block Values
 --------|-------|------------------|--------------
@@ -19,6 +20,7 @@ wrot | Sets the rotation transformation for texture injection | 1 | angle (in de
 norender | Sets the flag to disable rendering of the face | 0 | na
 nophysics | Sets the flag to disable rendering of the face | 0 | na
 push_wall | Pushes the wall buffer to the sector buffer, and resets it | 0 | na
+
 
 Portal Loading
 Command | Usage | Number of Blocks | Block Values
