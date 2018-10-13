@@ -42,7 +42,7 @@ Command | Usage | Number of Blocks | Block Values
 `push_portal` | Pushes the portal buffer to the sector buffer, and resets it | 0 | na
 
 # Example Map
-`
+```
 devmap1, by Andrew Johnson 2018 (SectorEdit18 v0.4b, sea v0.1);
 
 [apt] [-4]  [-4] [0]   !; 0
@@ -159,4 +159,4 @@ devmap1, by Andrew Johnson 2018 (SectorEdit18 v0.4b, sea v0.1);
 [push_sector]!;
 
 [eof]!
-`
+```
