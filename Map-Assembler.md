@@ -1,0 +1,1 @@
+Maps in SectorEdit are actually short programs that load the map data into the engine, and they are written in the SectorEdit Map Assembler Language.
