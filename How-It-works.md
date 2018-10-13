@@ -65,9 +65,9 @@ Because walls are clipped before rendering the texture coordinates are generated
      2. Find to transformation vector for U, and V axis
         * `U Transform = (Right Vector)`
         * `V Transform = (Right Vector) X (Plane Normal)` (Where X is a cross product)
-   * To find the U,V of any 3d point on the plane you can the compute: (Where "." is a dot product)
-        * `U = (U Transfrom).(3d Point)`
-        * `V = (V Transfrom).(3d Point)`
+   * The U,V plane coordinate can now be computed with two dot products:
+        * `U = (U Transfrom)dot(3d Point)`
+        * `V = (V Transfrom)dot(3d Point)`
 
 2. Apply a set of 2d transformations to each point
   * This consists of a shift (add a vector), stretch (multiply a vector), and rotation
