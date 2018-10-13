@@ -64,7 +64,7 @@ There are two types of clipping spaces:
   * An Orthographic Clipping Space is used for physics, like a perspective clipping space it defines a volume, and the same method can be used to test if a point is in that volume, however; unlike a perspective clipping space the planes never meet at a single point. This type of clipping space can be created from a polygon and it's normal vector, such that all of the planes in the clipping space are parallel to the normal vector. This provides a simple test to determine if a point is inside a 3d polygon.
 
 ### Triangle Stack
-The triangle stack is simple: a list of triangles, and their textures. At the end of every frame the texture stack is drawn texture by texture with OpenGL. A Visualization of triangulation can be [seen here](https://youtu.be/O8af9gzHoMU)
+The triangle stack is simple: a list of triangles, and their textures. At the end of every frame the texture stack is drawn texture by texture with OpenGL. A Visualization of triangulation can be [seen here](https://youtu.be/O8af9gzHoMU).
 
 ### Sector Traversal
 
