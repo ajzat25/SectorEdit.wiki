@@ -17,7 +17,11 @@ The rendering process is recursive, and is started by:
 1. Creating a initial clipping space that contains the camera entire view
 2. Calling the **SectorShader** on the sector containing the camera, using the previously mentioned clipping space.
 
-**Note:** the triangle buffer, and texture buffer are also cleared before rendering.
+**Note:** The triangle buffer, and texture buffer are also cleared before rendering.
 
 # SectorShader
-The SectorShader is quite simple
+The SectorShader does two things:
+1. Call the FaceShader on all Faces in the sector
+2. Call the PortalShader on all Portals in the sector, except the portal from which the sector has been drawn from
+
+# FaceShader 
