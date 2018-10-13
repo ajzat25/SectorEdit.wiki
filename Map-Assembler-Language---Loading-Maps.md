@@ -5,8 +5,9 @@ Maps in SectorEdit are actually short programs that load the map data into the e
  * `[` = begin block
  * `]` = end block
  * `!` = end command
+
 Example:
-`;[form][value 1][value 2]!`
+`;[command][value 1][value 2]!`
 
 ## Syntax
 Command | Usage | Number of Blocks | Block Values
