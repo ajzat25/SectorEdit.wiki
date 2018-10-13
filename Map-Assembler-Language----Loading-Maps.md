@@ -11,7 +11,7 @@ Example:
 
 Anything outside of a [block] will ignored, and file should end with `;[eof]!`
 
-Below is a map of the buffers used to load the map:
+Below is a diagram of the buffers used to load the map:
 
 ```
 +-----------------------------+
