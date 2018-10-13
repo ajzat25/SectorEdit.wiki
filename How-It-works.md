@@ -54,3 +54,6 @@ There are two types of clipping spaces:
   * Perspective Clipping space's are used for render portals, and can be created from a 3d polygon, and a single point where all of the planes intersect. If the point chosen to create the Clipping Space from is the camera, then any polygon clipped into that clipping space, when viewed from the camera's position, will appear to be clipped to the polygon it was created from.
 * Orthographic Clipping Space:
   * An Orthographic Clipping Space is used for physics, like a perspective clipping space it defines a volume, and the same method can be used to test if a point is in that volume, however; unlike a perspective clipping space the planes never meet at a single point. This type of clipping space can be created from a polygon and it's normal vector, such that all of the planes in the clipping space are parallel to the normal vector. This provides a simple test to determine if a point is inside a 3d polygon.
+
+# Triangle Stack
+The triangle stack is simple: a list of triangles, and their textures. At the end of every frame the texture stack is drawn texture by texture with OpenGL.
