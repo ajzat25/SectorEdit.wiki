@@ -21,7 +21,7 @@ Portal Rendering solves two of the most difficult problems in 3d graphics at onc
     * The real reason portal rendering is used, is because it efficiently renders only what is necessary, and doesn't waist time futility rendering shapes that will be occluded by others.
 
 ## Space Partitioning
-Before Runtime the map is subdivided into convex **Sectors**. Sectors are groups of **Faces**, and **Portals**. Faces are the visible walls in any given sector, and Portals are the Edges of the sector with no face. All Portals contain a polygon, and a reference to a sector on the other side of the portal (a value for an opposite portal is also stored to prevent infinite sector loops). When the partitioned map's sectors are connected they form a mesh that connects each sector to its adjacent sectors, this is called the **Sector Mesh**, and It has some useful properties that will speed up rendering, and physics calculations.
+Before Runtime the map is subdivided into convex **Sectors**. Sectors are groups of **Faces**, and **Portals**. Faces are the visible walls in any given sector, and Portals are the Edges of the sector with no face. All Portals contain a polygon, and a reference to a sector on the other side of the portal (a value for an opposite portal is also stored to prevent infinite sector loops). When the partitioned map's sectors are connected they form a mesh that connects each sector to its adjacent sectors, this is called the **Sector Mesh**, and It has some useful properties that will speed up rendering, and physics calculations. Note that all Faces, and Portals must also be convex.
 
 ## Rendering!
 The rendering process is recursive, and is started by:
