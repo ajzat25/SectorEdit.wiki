@@ -54,6 +54,24 @@ The Portal shader is where the recursive part of the rendering takes place.
 5. Call the sectorShader on the sector referenced by the portal, passing it the new clipping space
 
 ### Texture Injection
+Because walls are clipped before rendering the texture coordinates are generated based on the new coordinates of the clipped polygon. The steps:
+1. Transform the polygon to lay on the U,V plane such that Z=0 for all coplanar points
+   * This Transformation is quite simple to perform, however it requires some pre-calculation:
+     1. Find the "right vector" of the plane:
+        * For planes who's normal is not parallel to the X,Y plane: The cross product of a vector pointing up (0,0,1), and the normal vector of the plane: `right = (0,0,1) X Normal`
+        * For planes who's normal vector is parallel to the X,Y Plane: A fixed value of (0,1,0) is used
+     2. Find to transformation vector for U, and V axis
+        * `U Transform = (Right Vector)`
+        * `V Transform = (Right Vector) X (Plane Normal)` (Where X is a cross product)
+   * To find the U,V of any 3d point on the plane you can the compute: (Where "." is a dot product)
+        * `U = (U Transfrom).(3d Point)`
+        * `V = (V Transfrom).(3d Point)`
+
+2. Apply a set of 2d transformations to each point
+  * This consists of a shift (add a vector), stretch (multiply a vector), and rotation
+     *This rotation can be pre-calculated by storing Sin, and Cos values
+
+3. Attach resulting 2d coordinates to 3d inputs
 
 ## ClippingSpace
 A ClippingSpace is a set of planes, that define a volume. A point is defined as this volume if it lays on the same  side of each plane as the plane's normal.
