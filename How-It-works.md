@@ -34,7 +34,7 @@ The SectorShader does two things:
 # FaceShader
 The Face shader draws one face, into a clipping space.
 1. Clip the Face to the near plane
-2. Clip that to the parent portals clipping space.
+2. Clip that to the parent portals clipping space. (This step is skipped if CPU acceleration is disabled)
 3. If there are not enough remaining points to make a triangle: stop processing this face
 4. Inject Texture Coordinates
 5. Triangulate the polygon, and add the result to the triangle stack
