@@ -1,4 +1,4 @@
-Maps in SectorEdit are actually short programs that load the map data into the engine, and they are written in the SectorEdit Map Assembler Language.
+Maps in SectorEdit are actually short programs that load the map data into the engine, and they are written in the SectorEdit Map Assembler Language (SEMA).
 
 ### Commands
 Command | Usage | Number of Blocks | Block Values
@@ -9,3 +9,8 @@ wtex | Sets the face buffer's texture | 1 | texture id
 wlin | Sets the stretch transformation vector for texture injection | 2 | 1:x, 2:y
 wshf | Sets the shift transformation vector for texture injection | 2 | 1:x, 2:y
 wrot | Sets the rotation transformation for texture injection | 1 | angle (in degrees)
+norender | Sets the flag to disable rendering of the face | 0 | na |
+nophysics | Sets the flag to disable rendering of the face | 0 | na |
+push_wall | Pushes the wall to the sector buffer, and resets it | 0 | na |
+appt | Adds a indexed vertex to the portal buffer | any | indexed reference to map vertices
+pref | Sets the reference values of the portal buffer | 2 | 1:sector id, 2: portal id
