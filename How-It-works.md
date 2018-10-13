@@ -3,10 +3,10 @@ The engine has two modes:
 * CPU accelerated / Wall Clipped
 * Standard
 
-## Overview: CPU accelerated
+### Overview: CPU accelerated
 In the CPU accelerated mode the engine uses a technique called portal rendering, however it's implementation is unusual and designed to supplement the GPU's capabilities.
 
-## Overview: Standard
+### Overview: Standard
 In standard mode the engine uses uses portals to keep track of what sectors are partially visible, however it does not reduce geometry within sectors. This mode should only be used when there is a CPU bottleneck, or a GPU bus bottleneck on maps with high levels of detail. **This page will not cover the standard mode.**
 
 ***
@@ -26,7 +26,7 @@ It is finished by:
 
 **Note:** The triangle buffer, and texture buffer are also cleared before rendering.
 
-# SectorShader
+### SectorShader
 The SectorShader does two things:
 1. Call the FaceShader on all Faces in the sector (Passing the parent portals clippingSpace)
 2. Call the PortalShader on all Portals in the sector, except the portal from which the sector has been drawn from. (Passing the parent portals clippingSpace)
