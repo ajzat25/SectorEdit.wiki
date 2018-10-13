@@ -2,6 +2,7 @@ Maps in SectorEdit are actually short programs that load the map data into the e
 
 ### Commands
 General
+
 Command | Usage | Number of Blocks | Block Values
 --------|-------|------------------|--------------
 apt | Loads a map vertex into the sector-mesh | 3 | 1:x, 2:y, 3:z
@@ -10,6 +11,7 @@ push_sector | Pushes the sector buffer to the map buffer, and resets it | 0 | na
 
 
 Face Loading
+
 Command | Usage | Number of Blocks | Block Values
 --------|-------|------------------|--------------
 awpt | Adds a indexed vertex to the face buffer | any | indexed reference to map vertices
@@ -23,6 +25,7 @@ push_wall | Pushes the wall buffer to the sector buffer, and resets it | 0 | na
 
 
 Portal Loading
+
 Command | Usage | Number of Blocks | Block Values
 --------|-------|------------------|--------------
 appt | Adds a indexed vertex to the portal buffer | any | indexed reference to map vertices
