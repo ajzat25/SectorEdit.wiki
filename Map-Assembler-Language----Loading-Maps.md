@@ -12,11 +12,21 @@ Example:
 Anything outside of a [block] will ignored, and file should end with `;[eof]!`
 
 ```
-/--|
-|  V
-| Load Points
-|  V
-|--|
+/---------\
+| Points  |
+\---------/
+
+/---------------------------\
+|    Sector Buffer          |
+| /-------------\           |
+| | Face buffer |           |
+| \-------------/           |
+| /---------------\         |
+| | Portal buffer |         |
+| \---------------/         |
+|                           |
+\---------------------------/
+
 ```
 
 ## Syntax
