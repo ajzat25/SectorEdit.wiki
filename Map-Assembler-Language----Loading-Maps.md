@@ -30,7 +30,7 @@ Below is a diagram of the buffers used to load the map:
 | +-------------------------+ |
 +-----------------------------+
 ```
-Pushing a buffer will attach a copy of it to it's parent (eg: pushing the face buffer add a copy of the face buffer to the current sector buffer). Additionally pushing the Map buffer will finish loading the map, and is accomplished with a `eof`.
+Pushing a buffer will attach a copy of it to it's parent (eg: pushing the face buffer adds a copy of the face buffer to the current sector buffer). Additionally pushing the Map buffer will finish loading the map, and is accomplished with a `eof`.
 
 ## Syntax
 Command | Usage | Number of Blocks | Block Values
