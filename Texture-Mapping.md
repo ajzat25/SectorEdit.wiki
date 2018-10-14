@@ -1,1 +1,1 @@
-# **Texture Mapping is Done automatically, at runtime**
+# Texture Mapping is Done automatically, at runtime
