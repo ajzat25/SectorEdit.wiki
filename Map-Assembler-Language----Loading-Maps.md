@@ -67,6 +67,10 @@ Command | Usage | Number of Blocks | Block Values
 ```
 devmap1, by Andrew Johnson 2018 (SectorEdit18 v0.4b, sea v0.1);
 
+[atx][assets/texture/dev/256.png]!;
+[atx][assets/texture/dev/128.png]!;
+[atx][assets/texture/dev/512.png]!;
+
 [apt] [-4]  [-4] [0]  !;
 [apt] [15]  [-4] [0]  !;
 [apt] [8]   [4]  [0]  !;
