@@ -4,4 +4,4 @@
  * Stretch
  * Rotate
 
-The transformations are described using [SectorEdit Assembler](Map-Assembler-Language----Loading-Maps) Flags.
+The transformations are described using [SectorEdit Assembler](Map-Assembler-Language-and-Loading-Maps) Flags.
