@@ -1,1 +1,0 @@
-SectorEdit is not actively supported, it is just a project I'm working on for fun! I guaranty no level of stability, and provide no warranty. Enjoy! 
