@@ -33,7 +33,7 @@ Below is a diagram of the buffers used to load the map:
 Pushing a buffer will attach a copy of it to it's parent (eg: pushing the face buffer adds a copy of the face buffer to the current sector buffer). Additionally pushing the Map buffer will finish loading the map, and is accomplished with a `eof`.
 
 ## Syntax
-Command | Usage | Number of Blocks | Block Values
+Flag | Usage | Number of Blocks | Block Values
 --------|-------|------------------|--------------
 `apt` | Loads a map vertex into the sector-mesh | 3 | 1:x, 2:y, 3:z
 `eof` | Signals the end of the map, and pushes the map buffer into the engine | 0 | na
@@ -43,7 +43,7 @@ Command | Usage | Number of Blocks | Block Values
 
 ### Face Loading
 
-Command | Usage | Number of Blocks | Block Values
+Flag | Usage | Number of Blocks | Block Values
 --------|-------|------------------|--------------
 `awpt` | Adds a indexed vertex to the face buffer | any | indexed reference to map vertices
 `wtex` | Sets the face buffer's texture | 1 | texture id
@@ -57,7 +57,7 @@ Command | Usage | Number of Blocks | Block Values
 
 ### Portal Loading
 
-Command | Usage | Number of Blocks | Block Values
+Flag | Usage | Number of Blocks | Block Values
 --------|-------|------------------|--------------
 `appt` | Adds a indexed vertex to the portal buffer | any | indexed reference to map vertices
 `pref` | Sets the reference values of the portal buffer | 2 | 1:sector id, 2: portal id
