@@ -1,4 +1,2 @@
 # Welcome to the SectorEdit wiki!
-Good Pages:
-* [How Does It Work?](How-It-works)
-* [Dictionary of Relevant Math](Relevant-Math,-and-Calculations)
+The main page doesn't have anything yet :( but there are some useful pages on that handy sidebar over there ->
