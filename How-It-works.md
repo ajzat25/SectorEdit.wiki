@@ -10,7 +10,7 @@ In the CPU accelerated mode the engine uses a technique called portal rendering,
 In standard mode the engine uses uses portals to keep track of what sectors are partially visible, however it does not reduce geometry within sectors. This mode should only be used when there is a CPU bottleneck, or a GPU bus bottleneck on maps with high levels of detail. **This page will not cover the standard mode.**
 
 # A Special Implementation of Portal Rendering
-SectorEdit does portal rendering differently that most programs, in fact, it's implementation can be compared to ray-casting. Rather than creating render portals in screen space, render portals are created in world space as **clippingSpaces**. These clipping spaces are volumes projected from the camera, through each portal. This, in effect, defines the volume that a ray-caster's rays would pass through without the expensive process of preforming a ray-cast each from.
+SectorEdit does portal rendering differently that most programs, in fact, it's implementation can be compared to ray-casting. Rather than creating render portals in screen space, render portals are created in world space as **clippingSpaces**. These clipping spaces are volumes projected from the camera, through each portal. This, in effect, defines the volume that a ray-caster's rays would pass through without the expensive process of preforming a ray-cast.
 
 ### Why Portal Rendering?
 Portal Rendering solves two of the most difficult problems in 3d graphics at once:
